@@ -1,5 +1,6 @@
 "use client"
 
+import { on } from "events"
 import { useEffect, useMemo, useRef } from "react"
 import videojs from "video.js"
 
@@ -48,7 +49,7 @@ export const VideoPlayer = ({ options, onReady }: VideoPlayerProps) => {
       player.autoplay(options.autoplay)
       player.src(options.sources)
     }
-  }, [options, videoRef])
+  }, [options, videoRef, onReady, mergedOptions])
 
   useEffect(() => {
     const player = playerRef.current
