@@ -1,6 +1,5 @@
 "use client"
 
-import { on } from "events"
 import { useEffect, useMemo, useRef } from "react"
 import videojs from "video.js"
 
